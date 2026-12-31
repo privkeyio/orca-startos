@@ -1,0 +1,5 @@
+.git
+.startos
+node_modules
+javascript
+*.s9pk
