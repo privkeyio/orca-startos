@@ -35,7 +35,7 @@
 
 ## Image and Container Runtime
 
-One image, built from this repository's `Dockerfile`: the pinned upstream headless server release on Debian, with git, an SSH client, Node, Claude Code and Codex.
+One image, built from this repository's `Dockerfile`: the pinned upstream headless server release on Debian, with git, the GitHub CLI (`gh`), an SSH client, Node, Python 3, Claude Code and Codex.
 
 | Property      | Value                                                 |
 | ------------- | ----------------------------------------------------- |

@@ -6,7 +6,7 @@
 
 ## What you get on StartOS
 
-An **Orca Server** interface that the Orca desktop and mobile apps connect to. There is no web page to open. Your repositories, terminals and agent sessions live on this server, and Claude Code, Codex and git are already installed.
+An **Orca Server** interface that the Orca desktop and mobile apps connect to. There is no web page to open. Your repositories, terminals and agent sessions live on this server, and Claude Code, Codex, git, the GitHub CLI (`gh`) and Python 3 are already installed.
 
 ## Getting set up
 
@@ -45,6 +45,12 @@ An **Orca Server** interface that the Orca desktop and mobile apps connect to. T
    orca account select --agent claude --account <id>
    ```
 
+7. To let agents work with GitHub pull requests and issues, sign in the GitHub CLI. Anyone with a paired device can use this sign-in.
+
+   ```
+   gh auth login
+   ```
+
 ## Using Orca
 
 ### Actions
@@ -59,7 +65,7 @@ A paired device has a shell on this server as the `orca` user, and revoking it d
 
 1. Revoke the device.
 2. Run **List Paired Devices** and revoke any entry you do not recognize, including unused links. Then create a new mobile link and do not use it, which cancels any unused mobile link you cannot see.
-3. Revoke your Claude, Codex and git credentials with each provider.
+3. Revoke your Claude, Codex, GitHub CLI and git credentials with each provider.
 4. Before signing in again, restart this service, then check the home folder for changes you did not make, such as shell startup files, git settings and hooks, and agent settings. If you cannot be sure, uninstall and install fresh, which deletes everything on this server.
 
 ## Limitations
